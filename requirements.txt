@@ -1,0 +1,7 @@
+pyserial
+matplotlib
+pandas
+numpy
+scipy
+esptool
+mpremote
